@@ -1,0 +1,17 @@
+[
+    {
+        "id": "H-005",
+        "nombre": "Martillo",
+        "estado": "activa"
+    },
+    {
+        "id": "H-001",
+        "nombre": "Sierra Manual",
+        "estado": "activa"
+    },
+    {
+        "id": "H-002",
+        "nombre": "Carretilla",
+        "estado": "activa"
+    }
+]

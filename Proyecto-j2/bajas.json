@@ -1,0 +1,24 @@
+[
+    {
+        "id": "H-005",
+        "nombre": "Martillo",
+        "estado": "activa"
+    },
+    {
+        "id": "H-001",
+        "nombre": "Sierra Manual",
+        "estado": "activa"
+    },
+    {
+        "id": "H-002",
+        "nombre": "Carretilla",
+        "estado": "activa"
+    },
+    {
+        "id": "H-001",
+        "nombre": "Sierra manual",
+        "estado": "Dada de baja",
+        "fecha_baja": "2026-05-21",
+        "motivo": "deterioro"
+    }
+]
